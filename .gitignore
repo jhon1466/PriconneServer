@@ -1,0 +1,31 @@
+# Build
+bin/
+obj/
+*.user
+
+# Datos del juego (Cygames, copyright) y datos personales — NO subir
+master.db
+master.db.bak
+master_full.db
+master_jp.db
+resources/
+src/PriconneServer/seed/
+priconne_capture/
+_disabled_plugins/
+
+# Estado de jugadores (cuentas) — NO subir
+users.db
+*.db-shm
+*.db-wal
+**/users.db
+
+# Logs / temporales
+*.log
+run.log
+server.log
+exetest.log
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
